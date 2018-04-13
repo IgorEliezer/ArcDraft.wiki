@@ -1,5 +1,3 @@
-Bem-vindo ao **Manual do ArcDraft**!
-
 Lista de comandos versão 0.0.3:
 * AJ - Abrir esta ajuda
 * AE - Alinhar texto e bloco sem atributo
