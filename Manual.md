@@ -4,7 +4,7 @@
 :bulb: _Clique nos comandos para pular para detalhes de cada um!_
 
 **ArcDraft versão 0.0.3:**
-* [[AJ - Abrir esta ajuda|#aj---abrir-esta-ajuda]]
+* [[AJ - Abrir esta ajuda|Manual#aj]]
 * AE - Alinhar texto e bloco sem atributo
 * BB - Quebra no ponto
 * CUR - Definir camada corrente por seleção
