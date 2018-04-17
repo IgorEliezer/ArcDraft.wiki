@@ -1,8 +1,28 @@
 **No geral:** Basta entrar qualquer comando listado abaixo e seguir as instruções na linha de comando do CAD.
 
+## Lista de comandos do ArcDraft
+:bulb: _Clique nos comandos para pular para detalhes de cada um!_
+
+**ArcDraft versão 0.0.3:**
+* [[AJ - Abrir esta ajuda|#aj---abrir-esta-ajuda]]
+* AE - Alinhar texto e bloco sem atributo
+* BB - Quebra no ponto
+* CUR - Definir camada corrente por seleção
+* LBL - Listar blocos de uma seleção
+* LLA - Listar camadas de uma seleção
+* NLA - Criar camada
+* NS - Numerador sequencial
+* SOMT - Soma valores numéricos de textos
+* SS - Super save
+* TT - Transferir textos
+* UNT - Unir textos
+* VAA - Obter área
+* VA - Obter ângulo de objeto linear
+* VV - Obter ângulo de vértice
+
 ## Lista de comandos do ArcDraft com dicas
 
-### AJ - Abrir esta ajuda
+### AJ - Abrir a tela Sobre e Ajuda do ArcDraft
 * Abre a lista de comandos e a tela de "Sobre" do aplicativo.
 * Também mostra a versão do aplicativo, autoria e versão numérica do AutoCAD.
 
