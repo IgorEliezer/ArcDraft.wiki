@@ -5,20 +5,22 @@
 
 **ArcDraft versão 0.0.3:**
 * [[AJ - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
-* [[AE - Alinhar texto e bloco sem atributo|Manual#AE - Alinhar texto e bloco sem atributo]]
-* [[BB - Quebra no ponto|Manual#]]
-* [[CUR - Definir camada corrente por seleção|Manual#]]
-* [[LBL - Listar blocos de uma seleção|Manual#]]
-* [[LLA - Listar camadas de uma seleção|Manual#]]
-* [[NLA - Criar camada|Manual#]]
-* [[NS - Numerador sequencial|Manual#]]
-* [[SOMT - Soma valores numéricos de textos|Manual#]]
-* [[SS - Super save|Manual#]]
-* [[TT - Transferir textos|Manual#]]
-* [[UNT - Unir textos|Manual#]]
+* [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
+* [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
+* [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
+* [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção-novo]]
+* [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção-novo]]
+* [[NLA - Criar camada|Manual#nla---criar-camada]]
+* [[NS - Numerador sequencial|Manual#ns---numerador-sequencial]]
+* [[SOMT - Soma valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
+* [[SS - Super save|Manual#ss---super-save]]
+* [[TT - Transferir textos|Manual#tt---transferir-textos]]
+* [[UNT - Unir textos|Manual#unt---unir-textos]]
 * [[VAA - Obter área|Manual#]]
-* [[VA - Obter ângulo de objeto linear|Manual#]]
-* [[VV - Obter ângulo de vértice|Manual#]]
+* [[VA - Obter ângulo de objeto linear|Manual#vaa---obter-área-novo]]
+* [[VV - Obter ângulo de vértice|Manual#vv---obter-ângulo-de-vértice-novo]]
+
+***
 
 ## Lista de comandos do ArcDraft com dicas
 
@@ -80,3 +82,5 @@
 ### VV - Obter ângulo de vértice (novo)
 * Clique em dois objetos lineares, o comando te dá o ângulo de abertura no vértice (na intersecção das duas linhas), ângulo interno e externo.
 * Também te permite inserir um texto dos ângulos.
+
+***
