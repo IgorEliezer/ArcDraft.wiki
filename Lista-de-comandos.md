@@ -1,3 +1,6 @@
+_Para detalhes, ver [[Manual]]._
+
+***
 Lista de comandos versão 0.0.3:
 * AJ - Abrir esta ajuda
 * AE - Alinhar texto e bloco sem atributo
