@@ -4,21 +4,21 @@
 :bulb: _Clique nos comandos para pular para detalhes de cada um!_
 
 **ArcDraft versão 0.0.3:**
-* [[AJ - Abrir esta ajuda|Manual#aj]]
-* AE - Alinhar texto e bloco sem atributo
-* BB - Quebra no ponto
-* CUR - Definir camada corrente por seleção
-* LBL - Listar blocos de uma seleção
-* LLA - Listar camadas de uma seleção
-* NLA - Criar camada
-* NS - Numerador sequencial
-* SOMT - Soma valores numéricos de textos
-* SS - Super save
-* TT - Transferir textos
-* UNT - Unir textos
-* VAA - Obter área
-* VA - Obter ângulo de objeto linear
-* VV - Obter ângulo de vértice
+* [[AJ - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
+* [[AE - Alinhar texto e bloco sem atributo|Manual#AE - Alinhar texto e bloco sem atributo]]
+* [[BB - Quebra no ponto|Manual#]]
+* [[CUR - Definir camada corrente por seleção|Manual#]]
+* [[LBL - Listar blocos de uma seleção|Manual#]]
+* [[LLA - Listar camadas de uma seleção|Manual#]]
+* [[NLA - Criar camada|Manual#]]
+* [[NS - Numerador sequencial|Manual#]]
+* [[SOMT - Soma valores numéricos de textos|Manual#]]
+* [[SS - Super save|Manual#]]
+* [[TT - Transferir textos|Manual#]]
+* [[UNT - Unir textos|Manual#]]
+* [[VAA - Obter área|Manual#]]
+* [[VA - Obter ângulo de objeto linear|Manual#]]
+* [[VV - Obter ângulo de vértice|Manual#]]
 
 ## Lista de comandos do ArcDraft com dicas
 
