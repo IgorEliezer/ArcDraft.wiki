@@ -2,7 +2,7 @@ _Para detalhes, ver [[Manual]]._
 
 ***
 Lista de comandos versão 0.0.3:
-* AJ - Abrir esta ajuda
+* AJ - Abrir a ajuda
 * AE - Alinhar texto e bloco sem atributo
 * BB - Quebra no ponto
 * CUR - Definir camada corrente por seleção
