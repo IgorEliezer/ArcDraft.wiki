@@ -1,38 +1,62 @@
-Basta entrar qualquer comando listado abaixo e seguir as instruções na linha de comando do CAD.
+**No geral:** Basta entrar qualquer comando listado abaixo e seguir as instruções na linha de comando do CAD.
 
-## Lista de comandos do ArcDraft com dicas:
+## Lista de comandos do ArcDraft com dicas
 
-### AJ - Abrir a lista de comandos e a tela de "Sobre"
-Também mostra a versão do aplicativo, autoria e versão numérica do AutoCAD e processador do seu computador.
+### AJ - Abrir esta ajuda
+* Abre a lista de comandos e a tela de "Sobre" do aplicativo.
+* Também mostra a versão do aplicativo, autoria e versão numérica do AutoCAD.
 
 ### AE - Alinhar texto e bloco sem atributo
+* Alinha textos e blocos sem atributos com linhas, polilinhas ou qualquer entidade linear.
 
-### BB - Quebra no ponto (novo)
-Dá um break sem abrir um espaço. Divide linhas num ponto exato que pode ser uma intersecção ou qualquer lugar da linha.
-Não perde a sua configuração do OSNAP.
+### BB - Quebra no ponto
+* Dá um break sem abrir um espaço. Divide linhas num ponto exato que pode ser uma intersecção ou qualquer lugar da linha.
+* Não perde a sua configuração do OSNAP.
 
 ### CUR - Definir camada (layer) corrente por seleção
+* Muda o layer corrente do desenho para o layer da entidade selecionada. 
+
+### LBL - Listar blocos de uma seleção (novo)
+* Selecione qualquer parte do desenho, o comando irá listar os blocos da seleção e quantos há de cada um deles. Útil para fazer contagem e orçamentos.
+
+### LLA - Listar camadas de uma seleção (novo)
+* Selecione qualquer parte do desenho, o comando irá listar os layers da seleção e quantos objetos há em cada layer.
 
 ### NLA - Criar camada
-Cria camada e já a deixa corrente pronta para usar.
-Também capaz de mudar a cor de uma camada existente: redigite o nome da camada e uma nova cor.
-A numeração das cores são as mesmas da janela Colors do AutoCAD: 1 = vermelho, 2 = amarelo, 3 = verde, etc...
+* Cria camada e já a deixa corrente pronta para usar. Basta digitar um nome e o número da camada.
+* Também capaz de mudar a cor de uma camada existente: redigite o nome da camada e uma nova cor.
+* A numeração das cores são as mesmas da janela Colors do AutoCAD: 1 = vermelho, 2 = amarelo, 3 = verde, etc...
+
 ### NS - Numerador sequencial
-Útil para numerar pilares, vigas e degraus de escadas.
-Precisa primeiro de que os textos já estejam no desenho, então vai se clicando neles em ordem.
+* Útil para numerar pilares, vigas e degraus de escadas.
+* Precisa primeiro de que os textos já estejam no desenho, então vai se clicando neles em ordem.
 
-### SOMT - Soma valores numéricos de textos (novo)
-Usa os textos do desenho para fazer somas. Útil se você tem que somar tabelas no desenho.
-O comando suporta qualquer TEXT que começa com algoritmos, sinais de + e -, e ponto decimal. E faz subtração se o texto começa com sinal de menos.
-Usando 123 como exemplo:
-O comando entende: 123,  123.00 m², -123 unidades, +100, 100qualquertextoaqui etc.
-O comando ignora: qualquertextoaqui123, 123,00 (vírgula ao invés de ponto), 12qualquertextoaqui3, e qualquer outro objeto (linha, círculo, etc).
+### SOMT - Soma valores numéricos de textos
+* Usa os textos do desenho para fazer somas. Útil se você tem que somar tabelas no desenho.
+* O comando suporta qualquer TEXT que começa com algoritmos, sinais de + e -, e ponto decimal. E faz subtração se o texto começa com sinal de menos.
+* Usando 123 como exemplo:
+  * O comando entende: `123`,  `123.00 m²`, `-123 unidades`, `+100`, `100qualquertextoaqui` etc.
+  * O comando ignora: `qualquertextoaqui123`, `123,00` (vírgula ao invés de ponto), `12qualquertextoaqui3`, e qualquer outro objeto (linha, círculo, etc).
 
-### SS - Super save (novo)
-O comando limpa o desenho (PURGE ALL) removendo da memória qualquer elemento não usado (layers, blocks, estilos de dimensões etc), dá zoom extents, coloca o layer 0 como corrente, e salva.
+### SS - Super save
+* O comando limpa o desenho (PURGE ALL) removendo da memória qualquer elemento não usado (layers, blocks, estilos de dimensões etc), dá zoom extents, coloca o layer 0 como corrente, e salva.
 
 ### TT - Transferir textos
-Na verdade ele copia o texto de um lugar e transfere para outro sem apagar o original.
+* Ele copia o texto de um lugar e transfere para outro sem apagar o original.
+* Útil para transferir dados de um carimbo para o outro.
+
 ### UNT - Unir textos
-Une dois ou mais textos em um.
-Não apaga os textos originais.
+* Une dois ou mais textos em um.
+* Não apaga os textos originais.
+
+### VAA - Obter área (novo)
+* Clique em qualquer objeto com área, o comando te dá a área.
+* Também te permite inserir um texto da área.
+
+### VA - Obter ângulo de objeto linear (novo)
+* Clique em qualquer objeto linear, o comando te dá o ângulo nas duas direções (ré e vante).
+* Também te permite inserir um texto dos ângulos.
+
+### VV - Obter ângulo de vértice (novo)
+* Clique em dois objetos lineares, o comando te dá o ângulo de abertura no vértice (na intersecção das duas linhas), ângulo interno e externo.
+* Também te permite inserir um texto dos ângulos.
