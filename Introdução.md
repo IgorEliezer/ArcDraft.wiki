@@ -1,3 +1,6 @@
+_Para detalhes e lista de comandos, ver [[Manual]]._
+
+
 **ArcDraft** é um mini aplicativo CAD que oferece várias ferramentas de auxílio e edição rápida de desenho no CAD.
 
 Possui comandos para edição, medição, manipulação de camadas (layers), blocos e arquivos.
@@ -20,6 +23,6 @@ Possui comandos para edição, medição, manipulação de camadas (layers), blo
 * Deixa corrente o layer de objeto selecionado.
 * Super save: purge completo + zoom extents + layer 0 corrente + salva.
 
-_Para detalhes, ver [[Manual]]._
+_Para detalhes e lista de comandos, ver [[Manual]]._
 
 ***
