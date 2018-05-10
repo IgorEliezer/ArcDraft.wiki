@@ -40,10 +40,10 @@
 ### CUR - Definir camada (layer) corrente por seleção
 * Muda o layer corrente do desenho para o layer da entidade selecionada. 
 
-### LBL - Listar blocos de uma seleção (novo)
+### LBL - Listar blocos de uma seleção
 * Selecione qualquer parte do desenho, o comando irá listar os blocos da seleção e quantos há de cada um deles. Útil para fazer contagem e orçamentos.
 
-### LLA - Listar camadas de uma seleção (novo)
+### LLA - Listar camadas de uma seleção
 * Selecione qualquer parte do desenho, o comando irá listar os layers da seleção e quantos objetos há em cada layer.
 
 ### NLA - Criar camada
@@ -73,15 +73,15 @@
 * Une dois ou mais textos em um.
 * Não apaga os textos originais.
 
-### VAA - Obter área (novo)
+### VAA - Obter área
 * Clique em qualquer objeto com área, o comando te dá a área.
 * Também te permite inserir um texto da área.
 
-### VA - Obter ângulo de objeto linear (novo)
+### VA - Obter ângulo de objeto linear
 * Clique em qualquer objeto linear, o comando te dá o ângulo nas duas direções (ré e vante).
 * Também te permite inserir um texto dos ângulos.
 
-### VV - Obter ângulo de vértice (novo)
+### VV - Obter ângulo de vértice
 * Clique em dois objetos lineares, o comando te dá o ângulo de abertura no vértice (na intersecção das duas linhas), ângulo interno e externo.
 * Também te permite inserir um texto dos ângulos.
 
