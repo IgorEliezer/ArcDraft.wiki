@@ -10,10 +10,12 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
+* [[ICO - Inserir coordenadas X e Y|Manual#ico---inserir-coordenadas-x-e-y]]
 * [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção]]
 * [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção]]
 * [[NLA - Criar camada|Manual#nla---criar-camada]]
 * [[NS - Numerador sequencial|Manual#ns---numerador-sequencial]]
+* [[SOMPL - Somar comprimentos de polilinhas abertas|Manual#sompl---somar-comprimentos-de-polilinhas-abertas]] 
 * [[SOMT - Soma valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
 * [[SS - Super save|Manual#ss---super-save]]
 * [[TT - Transferir textos|Manual#tt---transferir-textos]]
@@ -21,6 +23,7 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * [[VAA - Obter área|Manual#]]
 * [[VA - Obter ângulo de objeto linear|Manual#vaa---obter-área]]
 * [[VV - Obter ângulo de vértice|Manual#vv---obter-ângulo-de-vértice]]
+* [[VPL - Obter comprimento de polilinha aberta|Manual#vpl---obter-comprimento-de-polilinha-aberta]]
 
 
 ***
@@ -40,7 +43,10 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * Não perde a sua configuração do OSNAP.
 
 ### CUR - Definir camada (layer) corrente por seleção
-* Muda o layer corrente do desenho para o layer da entidade selecionada. 
+* Muda o layer corrente do desenho para o layer da entidade selecionada.
+
+### ICO - Inserir coordenadas X e Y
+* Insere um texto com uma linha de chamada das coordenadas x e y do ponto selecionado.
 
 ### LBL - Listar blocos de uma seleção
 * Selecione qualquer parte do desenho, o comando irá listar os blocos da seleção e quantos há de cada um deles. Útil para fazer contagem e orçamentos.
@@ -56,6 +62,9 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ### NS - Numerador sequencial
 * Útil para numerar pilares, vigas e degraus de escadas.
 * Precisa primeiro de que os textos já estejam no desenho, então vai se clicando neles em ordem.
+
+### SOMPL - Somar comprimentos de polilinhas abertas
+* O comando dá o comprimento total das polilinhas selecionadas e dá uma opção para inserir o texto com o total no desenho.
 
 ### SOMT - Soma valores numéricos de textos
 * Usa os textos do desenho para fazer somas. Útil se você tem que somar tabelas no desenho.
@@ -86,6 +95,9 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ### VV - Obter ângulo de vértice
 * Clique em dois objetos lineares, o comando te dá o ângulo de abertura no vértice (na intersecção das duas linhas), ângulo interno e externo.
 * Também te permite inserir um texto dos ângulos.
+
+### VPL - Obter comprimento de polilinha aberta
+* O comando dá o comprimento da polilinha selecionada e dá uma opção para inserir o comprimento já no ângulo da polilinha.
 
 
 ***
