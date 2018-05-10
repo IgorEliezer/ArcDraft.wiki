@@ -1,6 +1,6 @@
 **No geral:** Basta entrar qualquer comando listado abaixo e seguir as instruções na linha de comando do CAD.
 
-Para novidades da última versão, ver [Novidades](https://github.com/IgorEliezer/ArcDraft/wiki#novidades).
+_Para novidades da última versão, ver [Novidades](https://github.com/IgorEliezer/ArcDraft/wiki#novidades)._
 
 ## Lista de comandos do ArcDraft
 :bulb: _Clique nos comandos para pular para detalhes de cada um._
@@ -87,4 +87,7 @@ Para novidades da última versão, ver [Novidades](https://github.com/IgorElieze
 * Clique em dois objetos lineares, o comando te dá o ângulo de abertura no vértice (na intersecção das duas linhas), ângulo interno e externo.
 * Também te permite inserir um texto dos ângulos.
 
+
 ***
+
+_Para novidades da última versão, ver [Novidades](https://github.com/IgorEliezer/ArcDraft/wiki#novidades)._
