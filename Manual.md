@@ -1,15 +1,17 @@
 **No geral:** Basta entrar qualquer comando listado abaixo e seguir as instruções na linha de comando do CAD.
 
+Para novidades da última versão, ver [Novidades](https://github.com/IgorEliezer/ArcDraft/wiki#novidades).
+
 ## Lista de comandos do ArcDraft
-:bulb: _Clique nos comandos para pular para detalhes de cada um!_
+:bulb: _Clique nos comandos para pular para detalhes de cada um._
 
 **ArcDraft versão 0.0.3:**
 * [[AJ - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
-* [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção-novo]]
-* [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção-novo]]
+* [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção]]
+* [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção]]
 * [[NLA - Criar camada|Manual#nla---criar-camada]]
 * [[NS - Numerador sequencial|Manual#ns---numerador-sequencial]]
 * [[SOMT - Soma valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
@@ -17,8 +19,8 @@
 * [[TT - Transferir textos|Manual#tt---transferir-textos]]
 * [[UNT - Unir textos|Manual#unt---unir-textos]]
 * [[VAA - Obter área|Manual#]]
-* [[VA - Obter ângulo de objeto linear|Manual#vaa---obter-área-novo]]
-* [[VV - Obter ângulo de vértice|Manual#vv---obter-ângulo-de-vértice-novo]]
+* [[VA - Obter ângulo de objeto linear|Manual#vaa---obter-área]]
+* [[VV - Obter ângulo de vértice|Manual#vv---obter-ângulo-de-vértice]]
 
 
 ***
