@@ -1,10 +1,8 @@
-Bem-vindo ao **Manual do ArcDraft**! _Um mini aplicativo para desenho em CAD._
+Bem-vindo ao **Manual do ArcDraft**! 
 
-**ArcDraft** é um aplicativo CAD que oferece várias ferramentas de auxílio e edição rápida para desenho no CAD.
-
-Possui comandos para edição, medição, manipulação de camadas (layers), blocos e arquivos.
+_Um mini aplicativo para desenho em CAD._
 
 Acesse as páginas existentes:
-* [[Lista de comandos]].
-* [[Manual]].
+* [[Introdução]].
+* [[Manual]], com lista de comandos.
 
