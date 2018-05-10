@@ -20,7 +20,9 @@
 * [[VA - Obter ângulo de objeto linear|Manual#vaa---obter-área-novo]]
 * [[VV - Obter ângulo de vértice|Manual#vv---obter-ângulo-de-vértice-novo]]
 
+
 ***
+
 
 ## Lista de comandos do ArcDraft com dicas
 
