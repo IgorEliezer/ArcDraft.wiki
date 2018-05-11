@@ -19,4 +19,4 @@ Todas as alterações podem ser vistas [aqui](https://github.com/IgorEliezer/Arc
 
 ***
 
-![](https://4.bp.blogspot.com/-CWEm6Ylsq8I/WtaXFDEqWMI/AAAAAAAAEYc/zhYH85PdkcgoHSVGNXc8s1SYja5At_0FACPcBGAYYCw/s1600/ArcDraft_003.png)
+![](https://4.bp.blogspot.com/-TiRik4cy7KY/WvT_WdiHbVI/AAAAAAAAFGo/XRQV8t_G9MYqTTQyv43Ms-1-RFdlvMSiwCEwYBhgL/s1600/ArcDraft_004.png)
