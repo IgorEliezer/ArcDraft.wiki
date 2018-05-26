@@ -1,13 +1,13 @@
 Bem-vindo ao **Manual do ArcDraft**! _Um mini aplicativo para desenho em CAD._
 
-Versão atual 0.0.3, em 17/04/2018.
+Versão atual 0.0.4, publicado em 10/05/2018.
 
 Acesse as páginas existentes:
 * [[Introdução]].
 * [[Manual]], com lista de comandos.
 
 ## Novidades
-Para versão 0.0.4 (10/05/2018):
+Para versão 0.0.4:
 * Novos comandos:
   * ICO - Inserir coordenadas X e Y
   * SOMPL - Somar comprimentos de polilinhas abertas
