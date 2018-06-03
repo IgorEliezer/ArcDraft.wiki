@@ -13,6 +13,7 @@ Para versão 0.0.5:
   * OSP - OSNAP pré-definido/recomendado
   * SCM - Scale múltiplo
 * Adiciona novas opções de contagem e listagem e funcionalidades.
+* O ArcDraft agora avisa se o desenhe não está em metros.
 
 Todas as alterações podem ser vistas [aqui](https://github.com/IgorEliezer/ArcDraft/commits/master).
 
