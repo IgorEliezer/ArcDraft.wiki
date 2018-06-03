@@ -10,16 +10,16 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
-* EVP - Escala de Viewport
+* [[EVP - Escala de Viewport|Manual#evp---escala-de-viewport]]
 * [[ICO - Inserir coordenadas X e Y|Manual#ico---inserir-coordenadas-x-e-y]]
 * [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção]]
 * [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção]]
 * [[NLA - Criar camada|Manual#nla---criar-camada]]
 * [[NS - Numerador sequencial|Manual#ns---numerador-sequencial]]
-* OSP - OSNAP pré-definido/recomendado (novo)
+* [[OSP - OSNAP pré-definido/recomendado|Manual#osp---osnap-pré-definidorecomendado]]
+* [[SCM - Scale múltiplo|Manual#scm---scale-múltiplo]]
 * [[SOMPL - Somar comprimentos de polilinhas abertas|Manual#sompl---somar-comprimentos-de-polilinhas-abertas]] 
 * [[SOMT - Soma valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
-* SCM - Scale múltiplo (novo)
 * [[SS - Super save|Manual#ss---super-save]]
 * [[TT - Transferir textos|Manual#tt---transferir-textos]]
 * [[UNT - Unir textos|Manual#unt---unir-textos]]
