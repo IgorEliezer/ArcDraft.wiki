@@ -5,12 +5,12 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ## Lista de comandos do ArcDraft
 :bulb: _Clique nos comandos para pular para detalhes de cada um._
 
-**ArcDraft versão 0.0.4:**
+**ArcDraft versão 0.0.5:**
 * [[AJ - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
-* EVP - Escala de Viewport (novo)
+* EVP - Escala de Viewport
 * [[ICO - Inserir coordenadas X e Y|Manual#ico---inserir-coordenadas-x-e-y]]
 * [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção]]
 * [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção]]
@@ -48,14 +48,21 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ### CUR - Definir camada (layer) corrente por seleção
 * Muda o layer corrente do desenho para o layer da entidade selecionada.
 
+### EVP - Escala de Viewport
+* Vá ao Paper Space, selecione um viewport. Escolha uma escala, por exemplo 1:100. O viewport será ajustado para a escala um para cem.
+
 ### ICO - Inserir coordenadas X e Y
 * Insere um texto com uma linha de chamada das coordenadas x e y do ponto selecionado.
 
 ### LBL - Listar blocos de uma seleção
-* Selecione qualquer parte do desenho, o comando irá listar os blocos da seleção e quantos há de cada um deles. Útil para fazer contagem e orçamentos.
+* Lista e conta blocos de uma seleção. Agora possui duas opções:
+  * Listar: selecione qualquer parte do desenho, o comando irá listar os blocos da seleção e quantos há de cada um deles. Útil para fazer contagem e orçamentos.
+  * Contar de um: irá contar quantos blocos há de um tipo de bloco selecionado dentro de uma seleção ou desenho inteiro (all).
 
 ### LLA - Listar camadas de uma seleção
-* Selecione qualquer parte do desenho, o comando irá listar os layers da seleção e quantos objetos há em cada layer.
+* Lista e conta objetos de uma seleção. Agora possui duas opções:
+  * Listar: selecione qualquer parte do desenho, o comando irá listar os layers da seleção e quantos objetos há em cada layer.
+  * Contar de um: irá contar quantos objetos há num layer selecionado dentro de uma seleção ou desenho inteiro (all).
 
 ### NLA - Criar camada
 * Cria camada e já a deixa corrente pronta para usar. Basta digitar um nome e o número da camada.
@@ -65,6 +72,14 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ### NS - Numerador sequencial
 * Útil para numerar pilares, vigas e degraus de escadas.
 * Precisa primeiro de que os textos já estejam no desenho, então vai se clicando neles em ordem.
+
+### OSP - OSNAP pré-definido/recomendado
+* O comando muda o OSNAP para os pontos mais úteis: endpoint, midpoint, center, intersection, perpendicular e nearest.
+* Útil para recuperar o OSNAP desconfigurado.
+  * **Futuro:** será possíve configurar os pontos de sua preferência para serem recuperados.
+
+### SCM - Scale múltiplo
+* Defina um fator de escala. A partir daqui, a cada seleção e um clique será aplicada o Scale definido.
 
 ### SOMPL - Somar comprimentos de polilinhas abertas
 * O comando dá o comprimento total das polilinhas selecionadas e dá uma opção para inserir o texto com o total no desenho.
