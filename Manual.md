@@ -6,7 +6,8 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 :bulb: _Clique nos comandos para pular para detalhes de cada um._
 
 **ArcDraft versão 0.0.5:**
-* [[AJ - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
+* [[?A - Abrir esta ajuda|Manual#aj---abrir-a-tela-sobre-e-ajuda-do-arcdraft]]
+* ACONFIG - Configuração básica do ArcDraft
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
@@ -19,7 +20,7 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * [[OSP - OSNAP pré-definido/recomendado|Manual#osp---osnap-pré-definidorecomendado]]
 * [[SCM - Scale múltiplo|Manual#scm---scale-múltiplo]]
 * [[SOMPL - Somar comprimentos de polilinhas abertas|Manual#sompl---somar-comprimentos-de-polilinhas-abertas]] 
-* [[SOMT - Soma valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
+* [[SOMT - Somar valores numéricos de textos|Manual#somt---soma-valores-numéricos-de-textos]]
 * [[SS - Super save|Manual#ss---super-save]]
 * [[TT - Transferir textos|Manual#tt---transferir-textos]]
 * [[UNT - Unir textos|Manual#unt---unir-textos]]
