@@ -6,7 +6,7 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 :bulb: _Clique nos comandos para pular para detalhes de cada um._
 
 **ArcDraft versão 0.1:**
-* [[?A - Ajuda e lista de comandos do ArcDraft|Manual#a---ajuda-e-lista-de-comandos-do-arcDraft]]
+* [[?A - Ajuda e lista de comandos do ArcDraft|Manual#a---ajuda-e-lista-de-comandos-do-arcdraft]]
 * [[ACONFIG - Configuração básica do ArcDraft|Manual#aconfig---configuração-básica-do-arcdraft]]
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
