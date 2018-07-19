@@ -43,7 +43,7 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * Abre a configuração do ArcDraft, possui três opções:
   * Escala de trabalho.
   * Altura base de texto.
-  * Formato de coordenada.
+  * Formato de coordenada: XY (X=123.45;Y=678.90) ou NE (N=678.90;E=123.45).
 
 ### AE - Alinhar texto e bloco sem atributo
 * Alinha textos e blocos sem atributos com linhas, polilinhas ou qualquer entidade linear.
