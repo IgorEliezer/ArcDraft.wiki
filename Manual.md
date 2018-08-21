@@ -43,10 +43,11 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * Também mostra a versão do aplicativo, autoria e versão numérica do AutoCAD.
 
 ### ACONFIG - Configuração básica do ArcDraft
-* Abre a configuração do ArcDraft, possui três opções:
+* Abre a configuração do ArcDraft, possui quatro opções:
   * Escala de trabalho.
   * Altura base de texto.
   * Formato de coordenada: XY (X=123.45;Y=678.90) ou NE (N=678.90;E=123.45).
+  * Nota: centralizado ou alinhado.
 
 ### AE - Alinhar texto e bloco sem atributo
 * Alinha textos e blocos sem atributos com linhas, polilinhas ou qualquer entidade linear.
