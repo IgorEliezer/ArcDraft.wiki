@@ -21,4 +21,4 @@ Todas as alterações podem ser vistas [aqui](https://github.com/IgorEliezer/Arc
 
 ***
 
-![](https://3.bp.blogspot.com/-U5zWul-pVEA/W1Cmc-_HWzI/AAAAAAAAH2A/ZIfTP_-eKBYs4x4B83hXTeIHYUe_jepCgCLcBGAs/s1600/ArcDraft_01.png)
+![](https://3.bp.blogspot.com/-CyraCSY6jik/W3tjjrPgyJI/AAAAAAAAIfs/Hni55c6PQEQwc4V_gQ0_N-mkdkRo55N5wCLcBGAs/s1600/ArcDraft_02.png)
