@@ -1,6 +1,6 @@
 Bem-vindo ao **Manual do ArcDraft**! _Um mini aplicativo para desenho em CAD._
 
-Versão atual 0.2, publicado em 20/08/2018.
+Versão atual 0.2.1, publicado em 21/08/2018.
 
 Acesse as páginas existentes:
 * [[Introdução]].
