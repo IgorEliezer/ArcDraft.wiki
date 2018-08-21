@@ -7,7 +7,7 @@ Acesse as páginas existentes:
 * [[Manual]], com lista de comandos.
 
 ## Novidades
-Versão 0.2:
+Versão 0.2.1:
 * Adiciona: comando "Nota com chamada".
 * Adiciona: comando "Achar nível a partir de duas cotas de nível".
 * Adiciona: comando "Inserir inclinação".
