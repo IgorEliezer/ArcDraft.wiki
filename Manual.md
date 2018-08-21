@@ -5,17 +5,20 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ## Lista de comandos do ArcDraft
 :bulb: _Clique nos comandos para pular para detalhes de cada um._
 
-**ArcDraft versão 0.1:**
+**ArcDraft versão 0.2:**
 * [[?A - Ajuda e lista de comandos do ArcDraft|Manual#a---ajuda-e-lista-de-comandos-do-arcdraft]]
 * [[ACONFIG - Configuração básica do ArcDraft|Manual#aconfig---configuração-básica-do-arcdraft]]
 * [[AE - Alinhar texto e bloco sem atributo|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
+* [[AN - Achar nível a partir de duas cotas de nível|Manual#ae---alinhar-texto-e-bloco-sem-atributo]]
 * [[BB - Quebra no ponto|Manual#bb---quebra-no-ponto]]
 * [[CUR - Definir camada corrente por seleção|Manual#cur---definir-camada-layer-corrente-por-seleção]]
 * [[EVP - Escala de Viewport|Manual#evp---escala-de-viewport]]
 * [[ICO - Inserir coordenadas X e Y|Manual#ico---inserir-coordenadas-x-e-y]]
+* [[II - Inserir inclinação|Manual#ico---inserir-coordenadas-x-e-y]]
 * [[LBL - Listar blocos de uma seleção|Manual#lbl---listar-blocos-de-uma-seleção]]
 * [[LLA - Listar camadas de uma seleção|Manual#lla---listar-camadas-de-uma-seleção]]
 * [[NLA - Criar camada|Manual#nla---criar-camada]]
+* [[NOTA - Nota com chamada|Manual#nla---criar-camada]]
 * [[NS - Numerador sequencial|Manual#ns---numerador-sequencial]]
 * [[OSP - OSNAP pré-definido/recomendado|Manual#osp---osnap-pré-definidorecomendado]]
 * [[SCM - Scale múltiplo|Manual#scm---scale-múltiplo]]
@@ -48,6 +51,10 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 ### AE - Alinhar texto e bloco sem atributo
 * Alinha textos e blocos sem atributos com linhas, polilinhas ou qualquer entidade linear.
 
+### AN - Achar nível a partir de duas cotas de nível
+* Clique em dois pontos ou selecione duas cotas de nível.
+* Clique em pontos intermediários para achar as cotas de níveis intermediárias.
+
 ### BB - Quebra no ponto
 * Dá um break sem abrir um espaço. Divide linhas num ponto exato que pode ser uma intersecção ou qualquer lugar da linha.
 * Não perde a sua configuração do OSNAP.
@@ -60,6 +67,10 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 
 ### ICO - Inserir coordenadas X e Y
 * Insere um texto com uma linha de chamada das coordenadas x e y do ponto selecionado.
+
+### II - Inserir inclinação
+* Clique em dois pontos ou selecione duas cotas de nível.
+* O programa calcula a inclinação.
 
 ### LBL - Listar blocos de uma seleção
 * Lista e conta blocos de uma seleção. Agora possui duas opções:
@@ -75,6 +86,11 @@ _Para novidades da última versão, ver [Novidades](https://github.com/IgorEliez
 * Cria camada e já a deixa corrente pronta para usar. Basta digitar um nome e o número da camada.
 * Também capaz de mudar a cor de uma camada existente: redigite o nome da camada e uma nova cor.
 * A numeração das cores são as mesmas da janela Colors do AutoCAD: 1 = vermelho, 2 = amarelo, 3 = verde, etc...
+
+### NOTA - Nota com chamada
+* Insere uma nota com linha de chamada.
+* Clique em dois pontos para a linha chamada e digite o texto.
+* Configurável pelo comando ACONFIG.
 
 ### NS - Numerador sequencial
 * Útil para numerar pilares, vigas e degraus de escadas.
