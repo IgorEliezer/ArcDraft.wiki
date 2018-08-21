@@ -17,6 +17,7 @@ Versão 0.2:
 * Código-fonte: algumas variáveis globais foram renomeadas e outras criadas paras as novas funcionalidades.
 
 Todas as alterações podem ser vistas [aqui](https://github.com/IgorEliezer/ArcDraft/commits/master).
+Postagens do [blog](https://igoreliezer.blogspot.com/search/label/ArcDraft).
 
 
 ***
