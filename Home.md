@@ -5,6 +5,7 @@ Versão atual 0.2.1, publicado em 21/08/2018.
 Acesse as páginas existentes:
 * [[Introdução]].
 * [[Manual]], com lista de comandos.
+* Baixar: [igoreliezer.com/arcdraft ](igoreliezer.com/arcdraft )
 
 ## Novidades
 Versão 0.2.1:
